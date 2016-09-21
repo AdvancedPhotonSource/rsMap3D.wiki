@@ -1,4 +1,5 @@
 ## rsMap3D (Reciprocal Space Mapping in 3D)
+![rsMap3D User Interface](https://confluence.aps.anl.gov/download/attachments/8814846/rsMap3DUI.png?api=v2 | width =200){:width="200px"}
 
 ### Overview
 As techniques for collecting X-Ray Scattering data advance, larger datasets, covering wider ranges of both q⃗ & E will be collected. Along with covering a wider range of (q⃗, E) space, these datasets will be collected much faster. With this in mind, better tools are needed to provide more insight into the data in a shorter time. rsMap3D is a tool that is meant to assist in providing users with a better look at the data in a timely fashion. 
