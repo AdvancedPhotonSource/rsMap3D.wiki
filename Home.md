@@ -10,5 +10,7 @@ rsMap3D depends on a number of python libraries.  Among these are:
 [spec2nexus](http://spec2nexus.readthedocs.io/en/latest/) A library for processing spec files.  X-ray experiments are often driven by an application [SPEC](https://www.certif.com).
 [h5py](http://www.h5py.org) Some image data and/or scan information is stored in HDF5 files
 
+## Installation instructions
+Instructions for installing remap on Linux, Windows and Mac OS X can be found [here](https://github.com/AdvancedPhotonSource/rsMap3D/blob/master/rsMap3D/docs/Installation/Installation.pdf)
 ## More information
 Information on this project will be moving to this site.  At this time some information is available on the [original project wiki](https://confluence.aps.anl.gov/display/RSM/SSG_000116+Reciprocal+Space+Mapping)
